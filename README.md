@@ -1,5 +1,6 @@
 <h1 align="center">Harley Gonçalves Teixeira</h1>
-<p align="center"><strong>Desenvolvedor Full Stack Sênior · Arquitetura de software · IA aplicada</strong></p>
+<p align="center"><strong>Senior Software Engineer | AI-Native Development</strong></p>
+<p align="center">AI Agents · Machine Learning · Software Architecture · Creator of <a href="https://github.com/Harley062/workflow-ia-codex">Prova</a></p>
 
 Desenvolvo sistemas e integrações para equipes que trabalham com CRMs, ERPs e serviços financeiros. Uso **OpenAI Codex** e **Claude Code** para investigar falhas, implementar mudanças e escrever testes. Eu defino o comportamento esperado, reviso o código e decido se a mudança está pronta para produção.
 
